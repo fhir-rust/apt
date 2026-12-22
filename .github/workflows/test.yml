@@ -1,0 +1,35 @@
+name: test
+
+# Installs from the served repository, the way a user does.
+on:
+  workflow_dispatch:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - name: Wait for Pages to serve this commit's index
+        run: |
+          want=$(curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/dists/stable/Release" | sha256sum)
+          for i in $(seq 60); do
+            got=$(curl -fsSL https://fhir-rust.github.io/apt/dists/stable/Release | sha256sum) && [ "$got" = "$want" ] && exit 0
+            sleep 10
+          done
+          exit 1
+      - name: apt install fhir
+        run: |
+          sudo install -d /etc/apt/keyrings
+          curl -fsSL https://fhir-rust.github.io/apt/fhir.asc | sudo tee /etc/apt/keyrings/fhir.asc >/dev/null
+          echo "deb [signed-by=/etc/apt/keyrings/fhir.asc] https://fhir-rust.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/fhir.list
+          sudo apt-get update
+          sudo apt-get install -y fhir
+          fhir --version
+          fhir fake -s 1 Patient | head -5

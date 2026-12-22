@@ -1,0 +1,12 @@
+Origin: fhir-rust
+Label: fhir
+Suite: stable
+Codename: stable
+Date: Tue, 22 Dec 2026 02:14:03 GMT
+Architectures: amd64 arm64
+Components: main
+SHA256:
+ f20eccc64db070ba215d1542e1f6104e1e15b9ae47facb4ca0e986e88f5b981b 701 main/binary-amd64/Packages
+ 1cbfd503ee96f7292ebaa7de73c828532b4cadc76826df03541d87f3e97768ff 491 main/binary-amd64/Packages.gz
+ 1c14bea6a6cc2bb99b46f7cc60d5da8ba3bdc1bc44440c4ede643b6702e057d8 701 main/binary-arm64/Packages
+ e301dc17297d0497342a08c476a951a66e580e540bd2539d9e18cb511f9c5057 491 main/binary-arm64/Packages.gz
