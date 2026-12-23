@@ -15,3 +15,21 @@ Description: command-line tool for fake FHIR data
 Filename: pool/main/f/fhir/fhir_0.2.0-1_arm64.deb
 Size: 43699864
 SHA256: f16566358259b297cd14b498cbe27806b64ccc2d8b9ba0e37947e5005dae11f3
+
+Package: fhir
+Version: 0.2.1-1
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 146555
+Section: utils
+Priority: optional
+Homepage: https://github.com/fhir-rust/fhir-rust
+Description: command-line tool for fake FHIR data
+ Generates seeded, reproducible, fake (random) FHIR resources and message
+ Bundles that pass structural validation. Not clinically plausible records.
+ .
+ HL7 and FHIR are the registered trademarks of Health Level Seven
+ International and their use does not constitute an endorsement by HL7.
+Filename: pool/main/f/fhir/fhir_0.2.1-1_arm64.deb
+Size: 43692506
+SHA256: 95f0912f7e26712b82db6b09b6aa07b3e8b4a592df752063269ea16a7e83c7f3
