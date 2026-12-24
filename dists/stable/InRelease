@@ -5,19 +5,19 @@ Origin: fhir-rust
 Label: fhir
 Suite: stable
 Codename: stable
-Date: Wed, 23 Dec 2026 20:59:05 GMT
+Date: Thu, 24 Dec 2026 23:28:41 GMT
 Architectures: amd64 arm64
 Components: main
 SHA256:
- f5f3cf9dcd73b3ecc29d363c283588096a206cd75aaf90e111f988bd98c054ac 1403 main/binary-amd64/Packages
- 8ee0e64220be6ce507f63e1a86652fce699e46bbffbddd8ea804cbd580f4d324 568 main/binary-amd64/Packages.gz
- 05db2bf7b4847c38a8181a03d969562e4d4f053d8a1cc125822f2aebda151caf 1403 main/binary-arm64/Packages
- a5f81d5c74e8144c53a88ece3b0aedabe81e92f4034eb2a6a22f87133c570bed 566 main/binary-arm64/Packages.gz
+ 9a6b7dd9c26f368cf3b2539fb488ade9374aa34975399752d474a49781b628af 2105 main/binary-amd64/Packages
+ a128f3c51d129276d33589b3de417644e80db819c8f83025e92ff6b84864b004 637 main/binary-amd64/Packages.gz
+ b1335a1d63295107dec0f6a9ec133ac44f6bd730b660f9862a1a81e689855b1b 2105 main/binary-arm64/Packages
+ 2fe5ca2f80a940d39e6c5cf52ca27f8cd6c6cf7150f4f1dd45d7ba649ddf6915 636 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQQj7NR9vMBs1Ts8H/I775KSO84d/QUCayw2GRsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQO++SkjvOHf2Q3wEAncwXX/vRJbk/9JS7hDqw
-tjcVB+ivjui5OcPGTLiZCtIA/iM/W3pBvDSX9jUyuvjyXXllPiIr1OFBAH9ycHCA
-rGAC
-=rdul
+iJEEARYKADkWIQQj7NR9vMBs1Ts8H/I775KSO84d/QUCay2qqRsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQO++SkjvOHf2r9wD/YSQIR1+86jSCZmqtfiZE
+Zb6RTkeCYfRr/Nlcpsq1TMwA/0sUfJtU/3QA8pu2S3GADvhlBDOxcNkZMzD87EIB
+dEAN
+=nnRu
 -----END PGP SIGNATURE-----
