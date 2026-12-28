@@ -5,7 +5,7 @@ Origin: fhir-rust
 Label: fhir
 Suite: stable
 Codename: stable
-Date: Sun, 27 Dec 2026 01:12:07 GMT
+Date: Mon, 28 Dec 2026 12:24:38 GMT
 Architectures: amd64 arm64
 Components: main
 SHA256:
@@ -15,9 +15,9 @@ SHA256:
  a7c44210dbf29c0b2617eee4b7fe63392e2f97950d0cfb412a17755779a4fd0f 708 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQQj7NR9vMBs1Ts8H/I775KSO84d/QUCazBl6BsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQO++SkjvOHf1n9QEA/tNwXAJjjRljq7v34wyA
-oMWYFFKjfCBlBF4+zZ54vrMA/0I2NeKwvlGLKO1lH4/IWyhGm8I+6AGiMljPdNRo
-0skH
-=x4vE
+iJEEARYKADkWIQSCvxEfRHBC0UsIr2jSckwaDjFT/QUCazJVBhsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQ0nJMGg4xU/36XQD/c6qM1Le677O72A2hUhMo
+85bJvmwigTAuf0rb+Kj1q68A/2wUDKjk8KRhU99h4FUy8DZZ4NsL0d2wOKr63oCw
+Sn8F
+=KdJS
 -----END PGP SIGNATURE-----

@@ -24,12 +24,20 @@ jobs:
             sleep 10
           done
           exit 1
-      - name: apt install fhir
+      - name: Verify signing key and install packages
         run: |
+          set -euo pipefail
           sudo install -d /etc/apt/keyrings
           curl -fsSL https://fhir-rust.github.io/apt/fhir.asc | sudo tee /etc/apt/keyrings/fhir.asc >/dev/null
+          gpg --show-keys --with-colons /etc/apt/keyrings/fhir.asc | grep -q "^fpr:.*:82BF111F447042D14B08AF68D2724C1A0E3153FD:"
           echo "deb [signed-by=/etc/apt/keyrings/fhir.asc] https://fhir-rust.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/fhir.list
           sudo apt-get update
           sudo apt-get install -y fhir
           fhir --version
           fhir fake -s 1 Patient | head -5
+          if curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/dists/stable/main/binary-$(dpkg --print-architecture)/Packages" | grep -q "^Package: fhir-axum$"; then
+            sudo apt-get install -y fhir-axum
+            fhir_axum-cli --version
+            FHIR_AXUM_ASSETS=/usr/share/fhir-axum/assets FHIR_AXUM_DB=/tmp/test.sqlite fhir_axum-init r5
+            rm -f /tmp/test.sqlite
+          fi
