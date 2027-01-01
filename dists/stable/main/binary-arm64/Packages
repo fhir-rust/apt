@@ -69,3 +69,41 @@ Description: command-line tool for fake FHIR data
 Filename: pool/main/f/fhir/fhir_0.3.0-1_arm64.deb
 Size: 35092076
 SHA256: 296be714a3ea1dcc4a6e1218452861d27fa9ab4bb4028896120f4c8b0742d478
+
+Package: fhir
+Version: 0.3.3-1
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 119636
+Section: utils
+Priority: optional
+Homepage: https://github.com/fhir-rust/fhir-rust
+Description: command-line tool for fake FHIR data
+ Generates seeded, reproducible, fake (random) FHIR resources and message
+ Bundles that pass structural validation. Not clinically plausible records.
+ .
+ HL7 and FHIR are the registered trademarks of Health Level Seven
+ International and their use does not constitute an endorsement by HL7.
+Filename: pool/main/f/fhir/fhir_0.3.3-1_arm64.deb
+Size: 35183082
+SHA256: 732dc4b0d5ab4a7069691cab1b2c62cc1e402f16977e14e9f8334889d65ea80e
+
+Package: fhir-axum
+Version: 0.8.1-1
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 65969
+Section: web
+Priority: optional
+Homepage: https://github.com/fhir-rust/fhir-rust
+Description: FHIR RESTful API server and schema initializer
+ Statically linked fhir_axum-cli and fhir_axum-init binaries with bundled
+ relational map assets for SQLite, PostgreSQL, MySQL, MariaDB, SQL Server,
+ and Oracle in /usr/share/fhir-axum/assets. Oracle backend requires a glibc
+ build with Oracle Instant Client rather than this static musl package.
+ .
+ HL7 and FHIR are the registered trademarks of Health Level Seven
+ International and their use does not constitute an endorsement by HL7.
+Filename: pool/main/f/fhir-axum/fhir-axum_0.8.1-1_arm64.deb
+Size: 45159310
+SHA256: 9c0443a38379a381df9e180eb79b7536c262034fc2db559a3369c855cac04f73
